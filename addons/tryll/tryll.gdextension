@@ -1,0 +1,47 @@
+[configuration]
+
+entry_symbol = "tryll_godot_init"
+compatibility_minimum = "4.6"
+reloadable = false
+
+[libraries]
+
+; debug   = the editor and debug exports (cmake preset template-debug).
+; release = release exports (cmake preset template-release).
+windows.debug.x86_64 = "res://addons/tryll/bin/tryll_godot.windows.template_debug.x86_64.dll"
+windows.release.x86_64 = "res://addons/tryll/bin/tryll_godot.windows.template_release.x86_64.dll"
+
+[icons]
+
+; Params bases and the 29 generated params classes (12 sub-tables, 17 nodes).
+TryllParamsTable = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllNodeParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllClassifyAttributeChoice = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllClassifyAttributeDef = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllClassifyIntentClassThreshold = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllClassifyIntentEntry = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllContextOverrides = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllLocalizableText = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllLoraAdapter = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllModelAdaptation = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllOutputFilterOverrides = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllSamplingOverrides = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllToolParamDefinition = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllToolDefinition = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllGenerateParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllRegexGuardrailParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllCannedResponseParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllToolCallParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllRetrieveParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllInstructionParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllClassifyIntentParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllClassifyIntentLLMParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllIntentToInstructionParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllGenerateAndSpeakParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllSpeakParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllPauseParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllTransformParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllBranchParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllWriteToMemoryParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllSummarizeParams = "res://addons/tryll/icons/tryll_node_params.svg"
+TryllClassifyAttributesLLMParams = "res://addons/tryll/icons/tryll_node_params.svg"

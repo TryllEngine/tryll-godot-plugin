@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "version": "0.11.0",
+  "protocol_version": 35,
+  "base_url": "https://github.com/TryllEngine/tryll-godot-plugin/releases/download/v0.11.0/",
+  "channel": "public",
+  "variants": [
+    {
+      "name": "lite",
+      "file": "tryll-server-0.11.0-win64-lite.zip",
+      "size": 30747096,
+      "sha256": "bd139001a698a94c7b0a3577c062eadd272392564fad046392e57999a3937ded"
+    },
+    {
+      "name": "full",
+      "file": "tryll-server-0.11.0-win64-full.zip",
+      "size": 859228162,
+      "sha256": "35036f260302212f8e586f8889d1cd400802555fba01626d41cd3047b3ee3eb6"
+    }
+  ]
+}
